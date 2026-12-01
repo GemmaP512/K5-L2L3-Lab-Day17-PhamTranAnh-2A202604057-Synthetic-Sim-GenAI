@@ -1,0 +1,25 @@
+﻿file,nhom,quyet_dinh,vi_tri,ly_do
+g1_retry_00.png,g1,loai,Downloads/ai_images_retry/g1_retry_00.png,Bus và người nhỏ đứng cách mép xe; không thể hiện rõ trẻ bước ra từ phía khuất. Bề mặt mang phong cách dựng hình.
+g1_retry_01.png,g1,loai,Downloads/ai_images_retry/g1_retry_01.png,Có hai bus nhưng không có trẻ nhận diện rõ.
+g1_retry_02.png,g1,loai,Downloads/ai_images_retry/g1_retry_02.png,"Bus đỗ bên phải, không thấy trẻ bước ra từ sau xe."
+g1_retry_03.png,g1,loai,Downloads/ai_images_retry/g1_retry_03.png,"Đường và xe nhỏ bên phải, không có trẻ nhận diện rõ."
+g1_retry_04.png,g1,loai,Downloads/ai_images_retry/g1_retry_04.png,Toàn cảnh đường và bus xa; không có trẻ bước ra đủ rõ để xác minh kịch bản.
+g1_retry_05.png,g1,loai,Downloads/ai_images_retry/g1_retry_05.png,Có bus nhưng không thấy trẻ ở mép xe hoặc băng qua.
+g2_retry_00.png,g2,loai,Downloads/ai_images_retry/g2_retry_00.png,"Đêm mưa và đường phản chiếu, thiếu người băng qua; góc máy thấp."
+g2_retry_01.png,g2,loai,Downloads/ai_images_retry/g2_retry_01.png,Đêm mưa có xe nhưng không có người băng qua rõ.
+g2_retry_02.png,g2,loai,Downloads/ai_images_retry/g2_retry_02.png,"Góc máy sát đường, có phần xe và ánh đèn nhưng không có người băng qua rõ."
+g2_retry_03.png,g2,du_phong,Downloads/ai_images_retry/g2_retry_03.png,"Có người toàn thân trên đường ướt ban đêm và ô tô; có thể gán box. Tuy nhiên tư thế giống đi dọc đường về phía camera, chưa thể hiện rõ băng ngang; chưa tính đạt G2."
+g2_retry_04.png,g2,loai,Downloads/ai_images_retry/g2_retry_04.png,"Xe đỏ nhìn từ bên hông dưới mái sáng, không phải bố cục dashcam người băng qua đêm mưa."
+g2_retry_05.png,g2,loai,Downloads/ai_images_retry/g2_retry_05.png,Đêm mưa có ô tô nhưng không có người băng qua nhận diện rõ.
+g4_retry_00.png,g4,loai,Downloads/ai_images_retry/g4_retry_00.png,"Nội thất xe chiếm phần lớn khung, không thấy vật mục tiêu trên đường; không chọn cho lô box này."
+g4_retry_01.png,g4,loai,Downloads/ai_images_retry/g4_retry_01.png,"Xe đỏ chỉ là vệt nhòe mạnh trong sương, khó xác định biên box đáng tin cậy."
+g4_retry_02.png,g4,loai,Downloads/ai_images_retry/g4_retry_02.png,Sương trên đường nhưng chủ yếu nội thất và đường trống; thiếu vật mục tiêu rõ.
+g4_retry_03.png,g4,loai,Downloads/ai_images_retry/g4_retry_03.png,"Gương/nội thất chiếm phần lớn khung, đường trống trong sương; thiếu vật mục tiêu rõ."
+g4_retry_04.png,g4,loai,Downloads/ai_images_retry/g4_retry_04.png,"Đường có sương, không có person/car/bus nhận diện rõ; không chọn cho lô cần gán box."
+g4_retry_05.png,g4,giu,ai_images/g4_retry_05.png,"Góc nhìn theo đường, có sương và một xe dạng minibus nhận diện/gán box được. Còn phong cách dựng hình, vạch đường và tán cây thiếu tự nhiên; chủ đề G4 vẫn đạt, không yêu cầu ảnh phải là ảnh thật."
+g5_retry_00.png,g5,loai,Downloads/ai_images_retry/g5_retry_00.png,"Góc máy cao nhìn xuống, giao thông khá thưa; không đạt dashcam giờ tan tầm đông đúc."
+g5_retry_01.png,g5,loai,Downloads/ai_images_retry/g5_retry_01.png,"Góc cao nhìn xuống, nhiều xe méo và không thể hiện dòng giao thông đông theo góc dashcam."
+g5_retry_02.png,g5,loai,Downloads/ai_images_retry/g5_retry_02.png,"Nhiều vệt sáng thay cho xe, mặt đường khá trống; không thể gán đủ phương tiện như cảnh giờ cao điểm."
+g5_retry_03.png,g5,loai,Downloads/ai_images_retry/g5_retry_03.png,Đường rộng rất vắng với một ô tô chính; không đạt nhóm giao thông đông.
+g5_retry_04.png,g5,loai,Downloads/ai_images_retry/g5_retry_04.png,"Có xe và người nhưng mặt đường còn thưa, không thể hiện giao thông đông giờ tan tầm; người/xe có chi tiết méo."
+g5_retry_05.png,g5,loai,Downloads/ai_images_retry/g5_retry_05.png,Một ô tô chính trên đường vắng; không đạt tình huống giao thông đông.

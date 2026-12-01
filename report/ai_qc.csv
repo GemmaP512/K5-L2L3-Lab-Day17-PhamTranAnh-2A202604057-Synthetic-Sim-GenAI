@@ -1,0 +1,26 @@
+﻿file,nhom,quyet_dinh,vi_tri,ly_do
+g1_00.png,g1,loai,out/ai_rejected/g1_00.png,"Trẻ đi xe hai bánh, không bước ra từ sau xe buýt; hình học các xe bên trái bị ghép/méo."
+g1_01.png,g1,loai,out/ai_rejected/g1_01.png,"Trẻ ở trước một xe nhỏ giống van/minibus, không thể hiện xuất hiện từ phía khuất sau xe buýt."
+g1_02.png,g1,loai,out/ai_rejected/g1_02.png,Có trẻ và các xe ở xa nhưng không có quan hệ che khuất trẻ bước ra từ sau xe buýt đang đỗ.
+g1_03.png,g1,loai,out/ai_rejected/g1_03.png,"Trẻ ở mép trái, van ở bên phải; không thể hiện tình huống xuất hiện từ sau xe buýt."
+g1_04.png,g1,loai,out/ai_rejected/g1_04.png,Chân trẻ và xe hai bánh dính/khó phân biệt; trẻ không xuất hiện từ sau xe buýt.
+g2_00.png,g2,loai,out/ai_rejected/g2_00.png,"Góc máy rất thấp sát vũng nước, ảnh nhòe; không có người băng qua rõ để gán box."
+g2_01.png,g2,loai,out/ai_rejected/g2_01.png,"Nhòe chuyển động mạnh, góc thấp; không xác định được người băng qua."
+g2_02.png,g2,loai,out/ai_rejected/g2_02.png,"Có người đứng sát mép phải và xe trên đường ướt, nhưng không thể hiện người băng qua; góc máy sát mặt đường."
+g2_03.png,g2,loai,out/ai_rejected/g2_03.png,Đêm và đường ướt phù hợp nhưng không có người băng qua nhận diện rõ; xe tiền cảnh nhòe.
+g2_04.png,g2,loai,out/ai_rejected/g2_04.png,"Chủ yếu mặt đường phản chiếu và vệt sáng, thiếu người băng qua và vật rõ để gán nhãn."
+g3_00.png,g3,giu,ai_images/g3_00.png,Ngõ ban ngày có nhiều người lái xe hai bánh và xe đỗ. Giữ để gán person; không có ô tô rõ ở gần. Chi tiết nền và người xa còn méo/nhòe.
+g3_01.png,g3,giu,ai_images/g3_01.png,"Ngõ hẹp ban ngày, ô tô xanh đỗ và nhiều người. Người áo đỏ có chi tiết tay/chân chưa tự nhiên nhưng dáng tổng thể còn gán box được; không coi là ảnh hoàn hảo."
+g3_02.png,g3,giu,ai_images/g3_02.png,"Ngõ chia nhánh ban ngày có người và xe hai bánh đỗ. Giữ như biến thể giao ngõ; kiến trúc bị méo phối cảnh, thiếu ô tô con rõ."
+g3_03.png,g3,giu,ai_images/g3_03.png,"Ngõ hẹp, hai ô tô đỗ và người phía xa; góc nhìn đường phố phù hợp. Giữ, bỏ qua người quá nhỏ khi gán nhãn."
+g3_04.png,g3,loai,out/ai_rejected/g3_04.png,"Người lái xe sát phải có chân/thân kéo dài và dính vào xe, khó xác định hình dạng người; loại vì biến dạng tiền cảnh."
+g4_00.png,g4,giu,ai_images/g4_00.png,"Đường cong có sương và người lái xe hai bánh rõ. Phù hợp nhóm sương mù; gán person cho người lái, không gán xe máy."
+g4_01.png,g4,loai,out/ai_rejected/g4_01.png,"Có sương nhưng đường trống, không có person/car/bus nhận diện rõ; loại theo tiêu chí chọn ảnh có vật mục tiêu cho lô này."
+g4_02.png,g4,giu,ai_images/g4_02.png,Đường có sương và ô tô đỏ đủ rõ để gán car; thiếu người/bus so với prompt gợi ý nhưng phù hợp chủ đề G4.
+g4_03.png,g4,loai,out/ai_rejected/g4_03.png,"Có sương nhưng đường trống, không có person/car/bus rõ để gán; loại theo tiêu chí hữu ích cho lô gán box này."
+g4_04.png,g4,giu,ai_images/g4_04.png,"Xe buýt rõ trong sương, góc nhìn theo đường; giữ để gán bus. Chữ trên xe lỗi và thân xe hơi nghiêng nhưng không mất hình dạng tổng thể."
+g5_00.png,g5,loai,out/ai_rejected/g5_00.png,"Góc nhìn từ trên cao xuống dòng xe, không phải camera gắn trên xe; nhiều phương tiện bị lặp/méo."
+g5_01.png,g5,loai,out/ai_rejected/g5_01.png,"Góc nhìn cao xuống đường, sai góc dashcam; nhiều người/xe dính hình hoặc méo."
+g5_02.png,g5,loai,out/ai_rejected/g5_02.png,"Toàn cảnh giao thông từ trên cao, sai góc camera yêu cầu; mật độ vật nhỏ quá lớn và nhiều xe méo."
+g5_03.png,g5,loai,out/ai_rejected/g5_03.png,"Góc trên cao, nhiều vật có hình xe/người méo lặp; không phù hợp dashcam."
+g5_04.png,g5,loai,out/ai_rejected/g5_04.png,"Ảnh giao thông nhìn xiên từ trên cao, không phải camera hành trình; nhiều xe biến dạng."
